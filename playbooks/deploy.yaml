@@ -1,0 +1,6 @@
+- name: Installation des prérequis APT
+  hosts: allservers
+
+  roles:
+    - role: docker
+      tags: ['docker']

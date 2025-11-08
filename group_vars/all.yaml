@@ -1,0 +1,5 @@
+apt_packages_common:
+  - ca-certificates
+  - curl
+  - gnupg
+  - lsb-release
